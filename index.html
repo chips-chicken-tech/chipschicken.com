@@ -2,6 +2,15 @@
 <html lang="en">
 
   <head>
+        <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-FKP4ZGKNVT"></script>
+    <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-FKP4ZGKNVT');
+    </script>
 
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
@@ -9,6 +18,9 @@
     <meta name="author" content="">
     <link href="https://fonts.googleapis.com/css?family=Poppins:100,200,300,400,500,600,700,800,900&display=swap" rel="stylesheet">
     <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- logo for web tab -->
+    <link rel="icon" type="image/png" sizes="32x32" href="Chips_and_Chicken.png">
 
     <title>Chips&Chicken FastFood - faites vous plaisir sans contraintes</title>
 <!--
@@ -28,6 +40,81 @@ https://templatemo.com/tm-558-klassy-cafe
     <link rel="stylesheet" href="assets/css/owl-carousel.css">
 
     <link rel="stylesheet" href="assets/css/lightbox.css">
+
+    <!-- Manages the design of the social network logos -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+
+    <style>
+    /* Existing styles */
+    .left-content {
+        background-color: black; /* Set background to black */
+        color: white; /* Ensure text is visible on black background */
+        padding: 20px;
+    
+    }
+
+    .left-content h4 {
+        font-size: 24px; /* Default font size for heading */
+        color: white;
+    }
+
+    .left-content h6 {
+        font-size: 18px; /* Default font size for subheading */
+        color: white;
+    }
+
+    .main-white-button a {
+        color: black; /* Button text color */
+        background-color: white; /* Button background color */
+        padding: 10px 20px;
+        border-radius: 5px;
+        text-decoration: none;
+        font-size: 14px;
+        display: inline-block;
+        margin-top: 10px;
+    }
+
+    .main-white-button a:hover {
+        background-color: #f0ad4e; /* Add hover effect */
+        color: white;
+    }
+
+    /* Responsive styles for smaller screens */
+    @media (max-width: 768px) {
+        .left-content {
+            text-align: center; /* Center align content for smaller screens */
+            padding: 15px;
+        }
+
+        .left-content h4 {
+            font-size: 20px; /* Adjust font size for smaller screens */
+        }
+
+        .left-content h6 {
+            font-size: 16px; /* Adjust font size for smaller screens */
+        }
+
+        .main-white-button a {
+            font-size: 12px; /* Adjust button font size for smaller screens */
+            padding: 8px 15px; /* Adjust button padding for smaller screens */
+        }
+    }
+
+    @media (max-width: 480px) {
+        .left-content h4 {
+            font-size: 18px; /* Further reduce font size for very small screens */
+        }
+
+        .left-content h6 {
+            font-size: 14px; /* Further reduce font size for very small screens */
+        }
+
+        .main-white-button a {
+            font-size: 10px; /* Further reduce button font size */
+            padding: 6px 10px; /* Further reduce button padding */
+        }
+    }
+</style>
 
     </head>
     
@@ -52,13 +139,13 @@ https://templatemo.com/tm-558-klassy-cafe
                     <nav class="main-nav">
                         <!-- ***** Logo Start ***** -->
                         <a href="index.html" class="logo">
-                            <img src="assets/images/chipschicken_logo.png" align="Copyright chips&chicken">
+                            <img src="assets/images/chipschicken_logo_resized.png" align="Copyright chips&chicken">
                         </a>
                         <!-- ***** Logo End ***** -->
                         <!-- ***** Menu Start ***** -->
                         <ul class="nav">
-                            <li class="scroll-to-section"><a href="#top" class="active">Home</a></li>
-                            <li class="scroll-to-section"><a href="#about">About</a></li>
+                            <li class="scroll-to-section"><a href="#top" class="active">Accueil</a></li>
+                            <li class="scroll-to-section"><a href="#about">À propos de nous</a></li>
                            	
                         <!-- 
                             <li class="submenu">
@@ -71,18 +158,9 @@ https://templatemo.com/tm-558-klassy-cafe
                             </li>
                         -->
                             <li class="scroll-to-section"><a href="#menu">Menu</a></li>
-                            <li class="scroll-to-section"><a href="#chefs">Chefs</a></li> 
-                            <li class="submenu">
-                                <a href="javascript:;">Features</a>
-                                <ul>
-                                    <li><a href="#">Features Page 1</a></li>
-                                    <li><a href="#">Features Page 2</a></li>
-                                    <li><a href="#">Features Page 3</a></li>
-                                    <li><a href="#">Features Page 4</a></li>
-                                </ul>
-                            </li>
+                            <li class="scroll-to-section"><a href="#chefs">Actualités</a></li> 
                             <!-- <li class=""><a rel="sponsored" href="https://templatemo.com" target="_blank">External URL</a></li> -->
-                            <li class="scroll-to-section"><a href="#reservation">Contact Us</a></li> 
+                            <li class="scroll-to-section"><a href="https://chipschicken5.odoo.com/">Faire Une Réservation</a></li> 
                         </ul>        
                         <a class='menu-trigger'>
                             <span>Menu</span>
@@ -105,7 +183,13 @@ https://templatemo.com/tm-558-klassy-cafe
                             <h4>Chips&Chicken</h4>
                             <h6>CHEZ NOUS, FAITES-VOUS PLAISIR SANS CONTRAINTES</h6>
                             <div class="main-white-button scroll-to-section">
-                                <a href="#reservation">Notre Menu</a>
+                                <a href="menu_restaurant.html">Voir le menu restaurant</a>
+                            </div>
+                            <div class="main-white-button scroll-to-section">
+                                <a href="menu_reservation.html">Voir le menu réservation</a>
+                            </div>
+                            <div class="main-white-button scroll-to-section">
+                                <a href="menu_glace.html">Voir le menu glace</a>
                             </div>
                         </div>
                     </div>
@@ -116,14 +200,14 @@ https://templatemo.com/tm-558-klassy-cafe
                           <!-- Item -->
                           <div class="item">
                             <div class="img-fill">
-                                <img src="assets/images/slide-01-c&c.jpg" alt="">
+                                <img src="assets/c&c_images/intérieur.jpg" alt="">
                             </div>
                           </div>
                           <!-- // Item -->
                           <!-- Item -->
                           <div class="item">
                             <div class="img-fill">
-                                <img src="assets/images/slide-02-c&c.jpg" alt="">
+                                <img src="assets/c&c_images/poulet_riz.jpg" alt="">
                             </div>
                           </div>
                           <!-- // Item -->
@@ -149,28 +233,43 @@ https://templatemo.com/tm-558-klassy-cafe
                 <div class="col-lg-6 col-md-6 col-xs-12">
                     <div class="left-text-content">
                         <div class="section-heading">
-                            <h6>About Us</h6>
-                            <h2>We Leave A Delicious Memory For You</h2>
+                            <h6>À propos de nous</h6>
+                            <h2>Notre Mission Est De Servir Des Plats De Qualité</h2>
                         </div>
-                        <p>Klassy Cafe is one of the best <a href="https://templatemo.com/tag/restaurant" target="_blank" rel="sponsored">restaurant HTML templates</a> with Bootstrap v4.5.2 CSS framework. You can download and feel free to use this website template layout for your restaurant business. You are allowed to use this template for commercial purposes. <br><br>You are NOT allowed to redistribute the template ZIP file on any template donwnload website. Please contact us for more information.</p>
+                        <p>Chez Chips and Chicken, notre mission est de servir des plats de qualité à des prix abordables pour tous. <br><br>Nous comprenons que tout le monde veut pouvoir s’offrir de la qualité sans avoir à se ruiner. Chez nous, faites vous plaisir sans contraintes.</p>
                         <div class="row">
                             <div class="col-4">
-                                <img src="assets/images/about-thumb-01.jpg" alt="">
+                                <img src="assets/images/about-thumb-01-c&c.jpg" alt="">
                             </div>
                             <div class="col-4">
-                                <img src="assets/images/about-thumb-02.jpg" alt="">
+                                <img src="assets/images/about-thumb-02-c&c.jpg" alt="">
                             </div>
                             <div class="col-4">
-                                <img src="assets/images/about-thumb-03.jpg" alt="">
+                                <img src="assets/images/about-thumb-03-c&c.jpg" alt="">
                             </div>
                         </div>
                     </div>
                 </div>
+                <!-- ***** video section for the restarant ***** -->
+                 <!-- ***** TO DO: This section must feed into the phone screen ***** -->
                 <div class="col-lg-6 col-md-6 col-xs-12">
                     <div class="right-content">
-                        <div class="thumb">
-                            <a rel="nofollow" href="http://youtube.com"><i class="fa fa-play"></i></a>
-                            <img src="assets/images/about-video-bg.jpg" alt="">
+                        <div class="video-container">
+                            <!-- ***** <a rel="nofollow" href="http://youtube.com"><i class="fa fa-play"></i></a> ***** -->
+                                <iframe width="100%"
+                                 height="100%"
+                                 src="https://www.youtube-nocookie.com/embed/J1RBYuOnL-w?autoplay=1&mute=1&si=pyEaSsv-7suAgLU4"
+                                 title="YouTube video player"
+                                 frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                 referrerpolicy="strict-origin-when-cross-origin"
+                                 allow="autoplay"
+                                 allowfullscreen></iframe>
+                            </div>
+                        <br>
+                        <link href="https://awards.infcdn.net/2026_new/badge-circledLeaves27.css" rel="stylesheet"/>
+                        <a id="rg26-b-circledLeaves27" target="_blank" href="https://restaurantguru.com/Chips-and-Chicken-Fast-Food-Yaounde"
+                           class="rg26-b-circledLeaves27--light rg26-b-circledLeaves27--2025"> <span class="rg26-b-circledLeaves27__title">Recommandé</span>
+                            <span class="rg26-b-circledLeaves27__separator"></span> <span class="rg26-b-circledLeaves27__name">Chips and Chicken Fast Food</span></a>
                         </div>
                     </div>
                 </div>
@@ -185,8 +284,8 @@ https://templatemo.com/tm-558-klassy-cafe
             <div class="row">
                 <div class="col-lg-4">
                     <div class="section-heading">
-                        <h6>Our Menu</h6>
-                        <h2>Our selection of cakes with quality taste</h2>
+                        <h6>Notre Menu</h6>
+                        <h2>Une selection de nos produits</h2>
                     </div>
                 </div>
             </div>
@@ -196,72 +295,72 @@ https://templatemo.com/tm-558-klassy-cafe
                 <div class="owl-menu-item owl-carousel">
                     <div class="item">
                         <div class='card card1'>
-                            <div class="price"><h6>$14</h6></div>
+                            <div class="price"><h6>1000 FCFA</h6></div>
                             <div class='info'>
-                              <h1 class='title'>Chocolate Cake</h1>
-                              <p class='description'>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sedii do eiusmod teme.</p>
+                              <h1 class='title'>Salade Arc-En-Ciel</h1>
+                              <p class='description'>Chou rouge, chou blanc, carotte, laitue, oignon.</p>
                               <div class="main-text-button">
-                                  <div class="scroll-to-section"><a href="#reservation">Make Reservation <i class="fa fa-angle-down"></i></a></div>
+                                  <div class="scroll-to-section"><a href="https://chipschicken5.odoo.com/">Passez la commande<i class="fa fa-angle-down"></i></a></div>
                               </div>
                             </div>
                         </div>
                     </div>
                     <div class="item">
                         <div class='card card2'>
-                            <div class="price"><h6>$22</h6></div>
+                            <div class="price"><h6>1000 FCFA</h6></div>
                             <div class='info'>
-                              <h1 class='title'>Klassy Pancake</h1>
-                              <p class='description'>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sedii do eiusmod teme.</p>
+                              <h1 class='title'>Shawarma Poulet</h1>
+                              <p class='description'>Shawarma au poulet.</p>
                               <div class="main-text-button">
-                                  <div class="scroll-to-section"><a href="#reservation">Make Reservation <i class="fa fa-angle-down"></i></a></div>
+                                  <div class="scroll-to-section"><a href="https://chipschicken5.odoo.com/">Passez la commande<i class="fa fa-angle-down"></i></a></div>
                               </div>
                             </div>
                         </div>
                     </div>
                     <div class="item">
                         <div class='card card3'>
-                            <div class="price"><h6>$18</h6></div>
+                            <div class="price"><h6>3000 FCFA</h6></div>
                             <div class='info'>
-                              <h1 class='title'>Tall Klassy Bread</h1>
-                              <p class='description'>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sedii do eiusmod teme.</p>
+                              <h1 class='title'>Poulet kentucky</h1>
+                              <p class='description'>Poulet pané (poulet enrobé de chapelure).</p>
                               <div class="main-text-button">
-                                  <div class="scroll-to-section"><a href="#reservation">Make Reservation <i class="fa fa-angle-down"></i></a></div>
+                                  <div class="scroll-to-section"><a href="https://chipschicken5.odoo.com/">Passez la commande<i class="fa fa-angle-down"></i></a></div>
                               </div>
                             </div>
                         </div>
                     </div>
                     <div class="item">
                         <div class='card card4'>
-                            <div class="price"><h6>$10</h6></div>
+                            <div class="price"><h6>250 FCFA</h6></div>
                             <div class='info'>
-                              <h1 class='title'>Blueberry CheeseCake</h1>
-                              <p class='description'>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sedii do eiusmod teme.</p>
+                              <h1 class='title'>Cornet De Gaufre</h1>
+                              <p class='description'>Gaufre accompagnée d'une boule de glace.</p>
                               <div class="main-text-button">
-                                  <div class="scroll-to-section"><a href="#reservation">Make Reservation <i class="fa fa-angle-down"></i></a></div>
+                                  <div class="scroll-to-section"><a href="https://chipschicken5.odoo.com/">Passez la commande<i class="fa fa-angle-down"></i></a></div>
                               </div>
                             </div>
                         </div>
                     </div>
                     <div class="item">
                         <div class='card card5'>
-                            <div class="price"><h6>$8.50</h6></div>
+                            <div class="price"><h6>750 FCFA</h6></div>
                             <div class='info'>
-                              <h1 class='title'>Jus naturel 33 cl</h1>
-                              <p class='description'>Jus naturel de 33 centilitres, composé d'une saveur au choix.</p>
+                              <h1 class='title'>Yâpè - Jus naturel</h1>
+                              <p class='description'>0% conservateurs artificiels, 0% colorants, 100% fruits fait avec de l'eau minerale.</p>
                               <div class="main-text-button">
-                                  <div class="scroll-to-section"><a href="#reservation">Make Reservation <i class="fa fa-angle-down"></i></a></div>
+                                  <div class="scroll-to-section"><a href="https://chipschicken5.odoo.com/">Passez la commande<i class="fa fa-angle-down"></i></a></div>
                               </div>
                             </div>
                         </div>
                     </div>
                     <div class="item">
-                        <div class='card card3'>
-                            <div class="price"><h6>$7.25</h6></div>
+                        <div class='card card6'>
+                            <div class="price"><h6>500 FCFA</h6></div>
                             <div class='info'>
-                              <h1 class='title'>Klassic Cake</h1>
-                              <p class='description'>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sedii do eiusmod teme.</p>
+                              <h1 class='title'>Bhb</h1>
+                              <p class='description'>Beignet haricot bouillie.</p>
                               <div class="main-text-button">
-                                  <div class="scroll-to-section"><a href="#reservation">Make Reservation <i class="fa fa-angle-down"></i></a></div>
+                                  <div class="scroll-to-section"><a href="https://chipschicken5.odoo.com/">Passez la commande<i class="fa fa-angle-down"></i></a></div>
                               </div>
                             </div>
                         </div>
@@ -272,14 +371,14 @@ https://templatemo.com/tm-558-klassy-cafe
     </section>
     <!-- ***** Menu Area Ends ***** -->
 
-    <!-- ***** Chefs Area Starts ***** -->
+    <!-- ***** Company News ***** -->
     <section class="section" id="chefs">
         <div class="container">
             <div class="row">
                 <div class="col-lg-4 offset-lg-4 text-center">
                     <div class="section-heading">
-                        <h6>Our Chefs</h6>
-                        <h2>We offer the best ingredients for you</h2>
+                        <h6>Actualités</h6>
+                        <h2>Les actualités de notre entreprise</h2>
                     </div>
                 </div>
             </div>
@@ -289,15 +388,14 @@ https://templatemo.com/tm-558-klassy-cafe
                         <div class="thumb">
                             <div class="overlay"></div>
                             <ul class="social-icons">
-                                <li><a href="#"><i class="fa fa-facebook"></i></a></li>
-                                <li><a href="#"><i class="fa fa-twitter"></i></a></li>
-                                <li><a href="#"><i class="fa fa-instagram"></i></a></li>
+                                <li><a href="https://www.facebook.com/share/p/183kRRLJLs/"><i class="fab fa-facebook"></i></a></li>
                             </ul>
-                            <img src="assets/images/chefs-01.jpg" alt="Chef #1">
+                            <img src="assets\c&c_images\intérieur.jpg" alt="News #1">
                         </div>
                         <div class="down-content">
-                            <h4>Randy Walker</h4>
-                            <span>Pastry Chef</span>
+                            <h4>Bonne Année 2025</h4>
+                            <span>Bonne Année 2025  à tous ! Nos meilleurs voeux.
+                            </span>
                         </div>
                     </div>
                 </div>
@@ -306,15 +404,13 @@ https://templatemo.com/tm-558-klassy-cafe
                         <div class="thumb">
                             <div class="overlay"></div>
                             <ul class="social-icons">
-                                <li><a href="#"><i class="fa fa-facebook"></i></a></li>
-                                <li><a href="#"><i class="fa fa-twitter"></i></a></li>
-                                <li><a href="#"><i class="fa fa-behance"></i></a></li>
+                                <li><a href="https://chipschicken5.odoo.com/"><i class="fas fa-phone"></i></a></li>
                             </ul>
-                            <img src="assets/images/chefs-02.jpg" alt="Chef #2">
+                            <img src="assets\c&c_images\interieur birthday.jpg" alt="News #2">
                         </div>
                         <div class="down-content">
-                            <h4>David Martin</h4>
-                            <span>Cookie Chef</span>
+                            <h4>Faites vos réservations de fin d’année</h4>
+                            <span>Des réductions sont disponibles à partir de 2 réservations !</span>
                         </div>
                     </div>
                 </div>
@@ -323,15 +419,13 @@ https://templatemo.com/tm-558-klassy-cafe
                         <div class="thumb">
                             <div class="overlay"></div>
                             <ul class="social-icons">
-                                <li><a href="#"><i class="fa fa-facebook"></i></a></li>
-                                <li><a href="#"><i class="fa fa-twitter"></i></a></li>
-                                <li><a href="#"><i class="fa fa-google"></i></a></li>
+                                <li><a href="https://www.facebook.com/share/p/15UAjhRNmF/"><i class="fab fa-facebook"></i></a></li>
                             </ul>
-                            <img src="assets/images/chefs-03.jpg" alt="Chef #3">
+                            <img src="assets\c&c_images\glacier_recrutement.jpg" alt="News #3">
                         </div>
                         <div class="down-content">
-                            <h4>Peter Perkson</h4>
-                            <span>Pancake Chef</span>
+                            <h4>Nous recrutons</h4>
+                            <span>offre d'emploie pour glacier(e)</span>
                         </div>
                     </div>
                 </div>
@@ -347,23 +441,23 @@ https://templatemo.com/tm-558-klassy-cafe
                 <div class="col-lg-6 align-self-center">
                     <div class="left-text-content">
                         <div class="section-heading">
-                            <h6>Contact Us</h6>
-                            <h2>Here You Can Make A Reservation Or Just walkin to our cafe</h2>
+                            <h6>Contactez-nous</h6>
+                            <h2>Reservations pour évènements</h2>
                         </div>
-                        <p>Donec pretium est orci, non vulputate arcu hendrerit a. Fusce a eleifend riqsie, namei sollicitudin urna diam, sed commodo purus porta ut.</p>
+                        <p>Envoyez-nous un email pour faire vos réservations ou rendez-vous au restaurant situé au Carrefour du Lycée de Ngoa. Célébrez vos anniversaires, réunions de travail, demandes en mariage, cérémonies de mariage et bien d'autres chez nous . Chez Chips and Chicken Fast Food, faites-vous sans contraintes.</p>
                         <div class="row">
                             <div class="col-lg-6">
                                 <div class="phone">
                                     <i class="fa fa-phone"></i>
-                                    <h4>Phone Numbers</h4>
-                                    <span><a href="#">080-090-0990</a><br><a href="#">080-090-0880</a></span>
+                                    <h4>Numéro de téléphone</h4>
+                                    <span>+23765-764-9882</span>
                                 </div>
                             </div>
                             <div class="col-lg-6">
                                 <div class="message">
                                     <i class="fa fa-envelope"></i>
-                                    <h4>Emails</h4>
-                                    <span><a href="#">hello@company.com</a><br><a href="#">info@company.com</a></span>
+                                    <h4>Courriel</h4>
+                                    <span>chickenchips723@gmail.com</span>
                                 </div>
                             </div>
                         </div>
@@ -371,30 +465,30 @@ https://templatemo.com/tm-558-klassy-cafe
                 </div>
                 <div class="col-lg-6">
                     <div class="contact-form">
-                        <form id="contact" action="" method="post">
+                        <form id="contact" action="https://getform.io/f/byvvklga" method="post">
                           <div class="row">
                             <div class="col-lg-12">
-                                <h4>Table Reservation</h4>
+                                <h4>Faire Une Réservation</h4>
                             </div>
                             <div class="col-lg-6 col-sm-12">
                               <fieldset>
-                                <input name="name" type="text" id="name" placeholder="Your Name*" required="">
+                                <input name="nom" type="text" id="name" placeholder="Votre nom*" required="">
                               </fieldset>
                             </div>
                             <div class="col-lg-6 col-sm-12">
                               <fieldset>
-                              <input name="email" type="text" id="email" pattern="[^ @]*@[^ @]*" placeholder="Your Email Address" required="">
+                              <input name="addresse mail" type="text" id="email" pattern="[^ @]*@[^ @]*" placeholder="Votre adresse courriel">
                             </fieldset>
                             </div>
                             <div class="col-lg-6 col-sm-12">
                               <fieldset>
-                                <input name="phone" type="text" id="phone" placeholder="Phone Number*" required="">
+                                <input name="numéro de téléphone" type="text" id="phone" pattern="\d{9,12}" placeholder="Numéro de téléphone*" required="">
                               </fieldset>
                             </div>
                             <div class="col-md-6 col-sm-12">
                               <fieldset>
-                                <select value="number-guests" name="number-guests" id="number-guests">
-                                    <option value="number-guests">Number Of Guests</option>
+                                <select value="number-guests" name="nombre de personne" id="number-guests">
+                                    <option value="number-guests">Nombre de convives</option>
                                     <option name="1" id="1">1</option>
                                     <option name="2" id="2">2</option>
                                     <option name="3" id="3">3</option>
@@ -407,13 +501,14 @@ https://templatemo.com/tm-558-klassy-cafe
                                     <option name="10" id="10">10</option>
                                     <option name="11" id="11">11</option>
                                     <option name="12" id="12">12</option>
+                                    <option name="12" id="12">autre (préciser dans la section commentaire)</option>
                                 </select>
                               </fieldset>
                             </div>
                             <div class="col-lg-6">
                                 <div id="filterDate2">    
                                   <div class="input-group date" data-date-format="dd/mm/yyyy">
-                                    <input  name="date" id="date" type="text" class="form-control" placeholder="dd/mm/yyyy">
+                                    <input  name="date" id="date" type="text" class="form-control" placeholder="date de réservation">
                                     <div class="input-group-addon" >
                                       <span class="glyphicon glyphicon-th"></span>
                                     </div>
@@ -422,22 +517,24 @@ https://templatemo.com/tm-558-klassy-cafe
                             </div>
                             <div class="col-md-6 col-sm-12">
                               <fieldset>
-                                <select value="time" name="time" id="time">
-                                    <option value="time">Time</option>
-                                    <option name="Breakfast" id="Breakfast">Breakfast</option>
-                                    <option name="Lunch" id="Lunch">Lunch</option>
-                                    <option name="Dinner" id="Dinner">Dinner</option>
+                                <select value="time" name="réservation" id="time">
+                                    <option value="time">Pour quelle option souhaitez-vous faire une réservation ?</option>
+                                    <option name="anniversaires" id="anniversaires">Anniversaires</option>
+                                    <option name="travail" id="travail">Reunions de travail</option>
+                                    <option name="marriage_1" id="marriage_1">Demandes en marriage</option>
+                                    <option name="marriage_2" id="marriage_2">Ceremonies de marriage</option>
+                                    <option name="autre" id="autre">Autre (préciser dans la section commentaire)</option>
                                 </select>
                               </fieldset>
                             </div>
                             <div class="col-lg-12">
                               <fieldset>
-                                <textarea name="message" rows="6" id="message" placeholder="Message" required=""></textarea>
+                                <textarea name="commentaire" rows="6" id="message" placeholder="Laissez-nous un commentaire...." ></textarea>
                               </fieldset>
                             </div>
                             <div class="col-lg-12">
                               <fieldset>
-                                <button type="submit" id="form-submit" class="main-button-icon">Make A Reservation</button>
+                                <button type="submit" id="form-submit" class="main-button-icon">Réserver</button>
                               </fieldset>
                             </div>
                           </div>
@@ -449,14 +546,14 @@ https://templatemo.com/tm-558-klassy-cafe
     </section>
     <!-- ***** Reservation Area Ends ***** -->
 
-    <!-- ***** Menu Area Starts ***** -->
+    <!-- ***** Exceptional plats ***** -->
     <section class="section" id="offers">
         <div class="container">
             <div class="row">
                 <div class="col-lg-4 offset-lg-4 text-center">
                     <div class="section-heading">
-                        <h6>Klassy Week</h6>
-                        <h2>This Week’s Special Meal Offers</h2>
+                        <h6>Semaine Élégante</h6>
+                        <h2>Offres spéciales de repas de la semaine</h2>
                     </div>
                 </div>
             </div>
@@ -468,9 +565,9 @@ https://templatemo.com/tm-558-klassy-cafe
                                 <div class="row">
                                     <div class="col-lg-6 offset-lg-3">
                                         <ul>
-                                          <li><a href='#tabs-1'><img src="assets/images/tab-icon-01.png" alt="">Breakfast</a></li>
-                                          <li><a href='#tabs-2'><img src="assets/images/tab-icon-02.png" alt="">Lunch</a></a></li>
-                                          <li><a href='#tabs-3'><img src="assets/images/tab-icon-03.png" alt="">Dinner</a></a></li>
+                                          <li><a href='#tabs-1'><img src="assets/images/tab-icon-01.png" alt="">Petit-déjeuner</a></li>
+                                          <li><a href='#tabs-2'><img src="assets/images/tab-icon-02.png" alt="">Déjeuner</a></a></li>
+                                          <li><a href='#tabs-3'><img src="assets/images/tab-icon-03.png" alt="">Déssert</a></a></li>
                                         </ul>
                                     </div>
                                 </div>
@@ -485,31 +582,11 @@ https://templatemo.com/tm-558-klassy-cafe
                                                 <div class="left-list">
                                                     <div class="col-lg-12">
                                                         <div class="tab-item">
-                                                            <img src="assets/images/tab-item-01.png" alt="">
-                                                            <h4>Fresh Chicken Salad</h4>
-                                                            <p>Lorem ipsum dolor sit amet, consectetur koit adipiscing elit, sed do.</p>
+                                                            <img src="assets/images/meal_of_the_week/Salade d'avocat_2.jpeg" alt="">
+                                                            <h4>Salade D'avacot</h4>
+                                                            <p>Salade composée d'avocat, de carotte et d'un peu de laitue.</p>
                                                             <div class="price">
-                                                                <h6>$10.50</h6>
-                                                            </div>
-                                                        </div>
-                                                    </div>
-                                                    <div class="col-lg-12">
-                                                        <div class="tab-item">
-                                                            <img src="assets/images/tab-item-02.png" alt="">
-                                                            <h4>Orange Juice</h4>
-                                                            <p>Lorem ipsum dolor sit amet, consectetur koit adipiscing elit, sed do.</p>
-                                                            <div class="price">
-                                                                <h6>$8.50</h6>
-                                                            </div>
-                                                        </div>
-                                                    </div>
-                                                    <div class="col-lg-12">
-                                                        <div class="tab-item">
-                                                            <img src="assets/images/tab-item-03.png" alt="">
-                                                            <h4>Fruit Salad</h4>
-                                                            <p>Lorem ipsum dolor sit amet, consectetur koit adipiscing elit, sed do.</p>
-                                                            <div class="price">
-                                                                <h6>$9.90</h6>
+                                                                <h6>1000 F</h6>
                                                             </div>
                                                         </div>
                                                     </div>
@@ -521,31 +598,11 @@ https://templatemo.com/tm-558-klassy-cafe
                                                 <div class="right-list">
                                                     <div class="col-lg-12">
                                                         <div class="tab-item">
-                                                            <img src="assets/images/tab-item-04.png" alt="">
-                                                            <h4>Eggs Omelette</h4>
-                                                            <p>Lorem ipsum dolor sit amet, consectetur koit adipiscing elit, sed do.</p>
+                                                            <img src="assets/images/meal_of_the_week/Salade Chips and Chicken_2.jpeg" alt="">
+                                                            <h4>Salade Chips and Chicken</h4>
+                                                            <p>Ensemble de carottes, choux, pommes et poulet.</p>
                                                             <div class="price">
-                                                                <h6>$6.50</h6>
-                                                            </div>
-                                                        </div>
-                                                    </div>
-                                                    <div class="col-lg-12">
-                                                        <div class="tab-item">
-                                                            <img src="assets/images/tab-item-05.png" alt="">
-                                                            <h4>Dollma Pire</h4>
-                                                            <p>Lorem ipsum dolor sit amet, consectetur koit adipiscing elit, sed do.</p>
-                                                            <div class="price">
-                                                                <h6>$5.00</h6>
-                                                            </div>
-                                                        </div>
-                                                    </div>
-                                                    <div class="col-lg-12">
-                                                        <div class="tab-item">
-                                                            <img src="assets/images/tab-item-06.png" alt="">
-                                                            <h4>Omelette & Cheese</h4>
-                                                            <p>Lorem ipsum dolor sit amet, consectetur koit adipiscing elit, sed do.</p>
-                                                            <div class="price">
-                                                                <h6>$4.10</h6>
+                                                                <h6>1500 F</h6>
                                                             </div>
                                                         </div>
                                                     </div>
@@ -561,31 +618,11 @@ https://templatemo.com/tm-558-klassy-cafe
                                                 <div class="left-list">
                                                     <div class="col-lg-12">
                                                         <div class="tab-item">
-                                                            <img src="assets/images/tab-item-04.png" alt="">
-                                                            <h4>Eggs Omelette</h4>
-                                                            <p>Lorem ipsum dolor sit amet, consectetur koit adipiscing elit, sed do.</p>
+                                                            <img src="assets/images/meal_of_the_week/Quart de poulet fris plantain_2.jpeg" alt="">
+                                                            <h4>Quart de Poulet</h4>
+                                                            <p>Un quart de poulet frit.</p>
                                                             <div class="price">
-                                                                <h6>$14</h6>
-                                                            </div>
-                                                        </div>
-                                                    </div>
-                                                    <div class="col-lg-12">
-                                                        <div class="tab-item">
-                                                            <img src="assets/images/tab-item-05.png" alt="">
-                                                            <h4>Dollma Pire</h4>
-                                                            <p>Lorem ipsum dolor sit amet, consectetur koit adipiscing elit, sed do.</p>
-                                                            <div class="price">
-                                                                <h6>$18</h6>
-                                                            </div>
-                                                        </div>
-                                                    </div>
-                                                    <div class="col-lg-12">
-                                                        <div class="tab-item">
-                                                            <img src="assets/images/tab-item-06.png" alt="">
-                                                            <h4>Omelette & Cheese</h4>
-                                                            <p>Lorem ipsum dolor sit amet, consectetur koit adipiscing elit, sed do.</p>
-                                                            <div class="price">
-                                                                <h6>$22</h6>
+                                                                <h6>3000 F</h6>
                                                             </div>
                                                         </div>
                                                     </div>
@@ -597,31 +634,11 @@ https://templatemo.com/tm-558-klassy-cafe
                                                 <div class="right-list">
                                                     <div class="col-lg-12">
                                                         <div class="tab-item">
-                                                            <img src="assets/images/tab-item-01.png" alt="">
-                                                            <h4>Fresh Chicken Salad</h4>
-                                                            <p>Lorem ipsum dolor sit amet, consectetur koit adipiscing elit, sed do.</p>
+                                                            <img src="assets/images/meal_of_the_week/Emincé de boeuf aux légumes_2.jpeg" alt="">
+                                                            <h4>Emincé de Boeuf</h4>
+                                                            <p>Rôti de bœuf.</p>
                                                             <div class="price">
-                                                                <h6>$10</h6>
-                                                            </div>
-                                                        </div>
-                                                    </div>
-                                                    <div class="col-lg-12">
-                                                        <div class="tab-item">
-                                                            <img src="assets/images/tab-item-02.png" alt="">
-                                                            <h4>Orange Juice</h4>
-                                                            <p>Lorem ipsum dolor sit amet, consectetur koit adipiscing elit, sed do.</p>
-                                                            <div class="price">
-                                                                <h6>$20</h6>
-                                                            </div>
-                                                        </div>
-                                                    </div>
-                                                    <div class="col-lg-12">
-                                                        <div class="tab-item">
-                                                            <img src="assets/images/tab-item-03.png" alt="">
-                                                            <h4>Fruit Salad</h4>
-                                                            <p>Lorem ipsum dolor sit amet, consectetur koit adipiscing elit, sed do.</p>
-                                                            <div class="price">
-                                                                <h6>$30</h6>
+                                                                <h6>2000 F</h6>
                                                             </div>
                                                         </div>
                                                     </div>
@@ -637,31 +654,11 @@ https://templatemo.com/tm-558-klassy-cafe
                                                 <div class="left-list">
                                                     <div class="col-lg-12">
                                                         <div class="tab-item">
-                                                            <img src="assets/images/tab-item-05.png" alt="">
-                                                            <h4>Eggs Omelette</h4>
-                                                            <p>Lorem ipsum dolor sit amet, consectetur koit adipiscing elit, sed do.</p>
+                                                            <img src="assets/images/meal_of_the_week/Chic glace - bol 1000F.jpg" alt="">
+                                                            <h4>Bol de glace - Grand</h4>
+                                                            <p>Cette glace peut être servie molle ou ferme, façonnée en boule. Plusieurs saveurs (vanille, lait, chocolat, fraise et autres).</p>
                                                             <div class="price">
-                                                                <h6>$14</h6>
-                                                            </div>
-                                                        </div>
-                                                    </div>
-                                                    <div class="col-lg-12">
-                                                        <div class="tab-item">
-                                                            <img src="assets/images/tab-item-03.png" alt="">
-                                                            <h4>Orange Juice</h4>
-                                                            <p>Lorem ipsum dolor sit amet, consectetur koit adipiscing elit, sed do.</p>
-                                                            <div class="price">
-                                                                <h6>$18</h6>
-                                                            </div>
-                                                        </div>
-                                                    </div>
-                                                    <div class="col-lg-12">
-                                                        <div class="tab-item">
-                                                            <img src="assets/images/tab-item-02.png" alt="">
-                                                            <h4>Fruit Salad</h4>
-                                                            <p>Lorem ipsum dolor sit amet, consectetur koit adipiscing elit, sed do.</p>
-                                                            <div class="price">
-                                                                <h6>$10</h6>
+                                                                <h6>1000 F</h6>
                                                             </div>
                                                         </div>
                                                     </div>
@@ -673,31 +670,11 @@ https://templatemo.com/tm-558-klassy-cafe
                                                 <div class="right-list">
                                                     <div class="col-lg-12">
                                                         <div class="tab-item">
-                                                            <img src="assets/images/tab-item-06.png" alt="">
-                                                            <h4>Fresh Chicken Salad</h4>
-                                                            <p>Lorem ipsum dolor sit amet, consectetur koit adipiscing elit, sed do.</p>
+                                                            <img src="assets/images/meal_of_the_week/gaufres_2.jpg" alt="">
+                                                            <h4>Cornet de Gaufre</h4>
+                                                            <p>Gaufre accompagnée d'une boule de glace.</p>
                                                             <div class="price">
-                                                                <h6>$8.50</h6>
-                                                            </div>
-                                                        </div>
-                                                    </div>
-                                                    <div class="col-lg-12">
-                                                        <div class="tab-item">
-                                                            <img src="assets/images/tab-item-01.png" alt="">
-                                                            <h4>Dollma Pire</h4>
-                                                            <p>Lorem ipsum dolor sit amet, consectetur koit adipiscing elit, sed do.</p>
-                                                            <div class="price">
-                                                                <h6>$9</h6>
-                                                            </div>
-                                                        </div>
-                                                    </div>
-                                                    <div class="col-lg-12">
-                                                        <div class="tab-item">
-                                                            <img src="assets/images/tab-item-04.png" alt="">
-                                                            <h4>Omelette & Cheese</h4>
-                                                            <p>Lorem ipsum dolor sit amet, consectetur koit adipiscing elit, sed do.</p>
-                                                            <div class="price">
-                                                                <h6>$11</h6>
+                                                                <h6>250 F</h6>
                                                             </div>
                                                         </div>
                                                     </div>
@@ -713,32 +690,34 @@ https://templatemo.com/tm-558-klassy-cafe
             </div>
         </div>
     </section>
-    <!-- ***** Chefs Area Ends ***** --> 
+    <!-- ***** Exceptional plats Area Ends ***** --> 
     
     <!-- ***** Footer Start ***** -->
     <footer>
         <div class="container">
             <div class="row">
                 <div class="col-lg-4 col-xs-12">
+                    <p style="color: white;">Restons connectés</p>
                     <div class="right-text-content">
                             <ul class="social-icons">
-                                <li><a href="#"><i class="fa fa-facebook"></i></a></li>
-                                <li><a href="#"><i class="fa fa-twitter"></i></a></li>
-                                <li><a href="#"><i class="fa fa-linkedin"></i></a></li>
-                                <li><a href="#"><i class="fa fa-instagram"></i></a></li>
+                                <li><a href="https://www.facebook.com/www.chipsandchicken.cm"><i class="fab fa-facebook"></i></a></li>
+                                <li><a href="https://www.youtube.com/@chipsandchicken237"><i class="fab fa-youtube"></i></a></li>
+                                <li><a href="https://www.linkedin.com/company/chips-and-chicken-fast-food-restaurant"><i class="fab fa-linkedin"></i></a></li>
+                                <li><a href="https://www.instagram.com/chipsandchicken_fast_food/?utm_source=qr&igsh=MXJwMzNzZmltZXpsMQ%3D%3D"><i class="fab fa-instagram"></i></a></li>
+                                <li><a href="https://www.tiktok.com/@chipschicken_cam"><i class="fab fa-tiktok"></i></a></li>
                             </ul>
                     </div>
                 </div>
                 <div class="col-lg-4">
                     <div class="logo">
-                        <a href="index.html"><img src="assets/images/white-logo.png" alt=""></a>
+                        <a href="index.html"><img src="assets/images/logo/chips_logo_footer.png" sizes="55x55" alt=""></a>
                     </div>
                 </div>
                 <div class="col-lg-4 col-xs-12">
                     <div class="left-text-content">
-                        <p>© Copyright Klassy Cafe Co.
+                        <p>© Copyright Chips&Chicken
                         
-                        <br>Design: TemplateMo</p>
+                        <br>Localisation : Carrefour Lycée de Ngoa-Ekellé, Yaoundé</p>
                     </div>
                 </div>
             </div>
